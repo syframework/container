@@ -23,5 +23,8 @@
 	},
 	"provide": {
 		"psr/container-implementation": "1.0"
+	},
+	"scripts": {
+		"test": "XDEBUG_MODE=coverage phpunit --coverage-text --coverage-filter src tests"
 	}
 }
